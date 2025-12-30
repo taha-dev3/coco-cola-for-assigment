@@ -1,0 +1,399 @@
+
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 18px 80px;   
+  background: linear-gradient(
+  
+    195deg,
+    #e62402,
+    #fdd510,
+    #ffb3b3,
+    #cce6ff
+  );
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.logo {
+  font-size: 42px;
+  font-family: 'Brush Script MT', cursive;
+  font-weight: 900;
+  color: #000;
+  padding-left: 130px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 90px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+}
+
+
+.nav-links a:hover {
+  text-decoration: none;
+  color: wheat;
+  background: #000;
+  font-weight: 500;
+  font-size: 22px;
+  letter-spacing: 0.5px;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 22px;         
+}
+
+.nav-icons i {
+  font-size: 16px;  
+  color: #000;
+  cursor: pointer;
+}
+
+.nav-icons i:hover {
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    padding: 15px 25px;
+  }
+
+  .nav-links {
+    margin-top: 10px;
+    gap: 18px;
+  }
+}
+
+
+
+.carousel-item img {
+  height: 450px; 
+  width: 90%;    
+  margin: auto;  
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.carousel {
+  margin-top: 10px;
+}
+
+.card-container {
+  margin-bottom: 100px;
+  display: flex;
+  justify-content: center; 
+  gap: 15px; 
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: white;
+  border-radius: 30px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  width: 40%; 
+  margin-left: 50px;
+  overflow: hidden;
+  transition: transform 0.3s;
+  margin-top: 100px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 400px; 
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 12px;
+}
+
+.card-content h3 {
+  margin: 0 0 8px;
+  font-size: 18px; 
+  color: #e41e26;
+  font-weight: bolder;
+}
+
+.card-content p {
+  font-size: 13px; 
+  color: #333;
+  font-weight: bolder;
+}
+
+@media (max-width: 768px) {
+  .card {
+    width: 90%; 
+  }
+}
+
+.card-slider {
+  width:800px;      
+  overflow: hidden;
+  margin: auto;
+}
+
+.card-slider .slider-track {
+  display: flex;
+  gap: 20px;
+  animation: slide 100s linear infinite;
+}
+
+.card-slider .card { 
+  background: #1e1e1e;
+  border-radius: 12px;
+  overflow: hidden;
+  flex-shrink: 0;
+  color: #fff;
+  font-family: sans-serif;
+  transform: scale(1); 
+  opacity: 1;
+}
+
+.card-slider .card img {
+  width: 90%;
+  height: 440px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-slider .card h3 {
+  margin: 10px 12px 5px;
+  font-size: 18px;
+}
+
+.card-slider .card p {
+  margin: 0 12px 12px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.card-slider .slider-track {
+  display: flex;
+  gap: 20px;
+  animation: slide 18s linear infinite;
+}
+
+@keyframes slide {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-960px);
+  }
+}
+
+.big-card-container {
+  height: 190vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding: 20px;
+  gap: 30px;
+}
+
+.inner-card {
+  display: flex;
+  width: 100%;
+  height: 90%; 
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.first-card .card-image {
+  width: 75%;
+  height: 100%;
+}
+.first-card .card-text {
+  width: 67%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.second-card .card-image {
+  width: 75%;
+  height: 100%;
+  order: 2;
+}
+.second-card .card-text {
+  width: 67%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  order: 1;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 0; 
+}
+
+.card-text h2 {
+  margin: 0 0 10px;
+  font-size: 65px;
+  color: #e41e26;
+}
+
+.card-text p {
+  margin: 0;
+  font-size: 16px;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .inner-card {
+    flex-direction: column;
+    height: auto;
+  }
+  .card-image, .card-text {
+    width: 100%;
+  }
+  .second-card .card-image, .second-card .card-text {
+    order: 0;
+  }
+}
+
+#but{
+   display: inline-block;
+  padding: 12px 0px;
+  border: 2px solid #d3c6c6;
+  color: #e41e26;             
+  background: transparent;   
+  border-radius: 50px;       
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 14px
+}
+#but.hover{
+  background: #8b383b;
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    min-height: 100vh;   
+    overflow-x: hidden;
+    background: linear-gradient(135deg, #ff0000, #ff69b4);
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+
+
+
+.full-footer {
+  width: 100vw;
+  background: #000;
+  color: #fff;
+  margin: 0;
+  padding: 60px 0 30px;
+}
+
+.footer-inner {
+  max-width: 1400px;
+  margin: auto;
+  padding: 0 40px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+  padding-bottom: 20px;
+}
+
+.location-btn {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.4);
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin: 40px 0;
+}
+
+.footer-links div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: red;
+}
+
+.copyright {
+  text-align: right;
+  font-size: 13px;
+  opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+  .footer-links {
+    flex-direction: column;
+  }
+  .footer-top {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+.hell{
+  margin-right: 100px;
+}
